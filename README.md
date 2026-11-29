@@ -1,7 +1,7 @@
 <div align="center">
 
 <a href="https://github.com/anirudhjanjirala">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=24&duration=3200&pause=1000&color=E2E8F0&center=true&vCenter=true&width=520&lines=Hi%2C+I'm+Anirudh.;Python+%26+TypeScript.;Exploring+AI%2FML+%26+Open+Source." alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3200&pause=1000&color=0284C7&center=true&vCenter=true&width=520&lines=Hi%2C+I'm+Anirudh.;Python+%26+TypeScript.;Exploring+AI%2FML+%26+Open+Source." alt="Typing SVG" />
 </a>
 
 <br/>
@@ -12,7 +12,7 @@
 
 <br/><br/>
 
-<img height="150" src="https://github-readme-stats.vercel.app/api?username=anirudhjanjirala&show_icons=true&theme=transparent&hide_border=true&title_color=E2E8F0&text_color=94A3B8&icon_color=38BDF8" alt="GitHub Stats" />
-<img height="150" src="https://github-readme-stats.vercel.app/api/top-langs/?username=anirudhjanjirala&layout=compact&theme=transparent&hide_border=true&title_color=E2E8F0&text_color=94A3B8" alt="Top Languages" />
+<img height="150" src="https://github-readme-stats.vercel.app/api?username=anirudhjanjirala&show_icons=true&theme=transparent&hide_border=true&title_color=0284C7&text_color=475569&icon_color=0284C7" alt="GitHub Stats" />
+<img height="150" src="https://github-readme-stats.vercel.app/api/top-langs/?username=anirudhjanjirala&layout=compact&theme=transparent&hide_border=true&title_color=0284C7&text_color=475569" alt="Top Languages" />
 
 </div>
