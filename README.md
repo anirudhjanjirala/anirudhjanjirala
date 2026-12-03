@@ -1,6 +1,5 @@
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0f172a&height=160&section=header&text=Anirudh%20Janjirala&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=AI%20%26%20Full-Stack%20Engineer%20%7C%20Open%20Source%20Contributor&descAlignY=62&descSize=16" alt="Header" width="100%" />
-</p>
+<h1 align="center">Hi, I'm Anirudh 👋</h1>
+<p align="center"><strong>AI & Full-Stack Software Engineer | Open Source Contributor</strong></p>
 
 <p align="center">
   <a href="https://github.com/anirudhjanjirala">
