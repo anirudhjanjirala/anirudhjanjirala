@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1e293b,100:3b82f6&height=170&section=header&text=Anirudh%20Janjirala&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=AI%20%26%20Full-Stack%20Engineer%20%7C%20Open%20Source%20Contributor&descAlignY=62&descSize=16" alt="Header" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0f172a&height=160&section=header&text=Anirudh%20Janjirala&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=AI%20%26%20Full-Stack%20Engineer%20%7C%20Open%20Source%20Contributor&descAlignY=62&descSize=16" alt="Header" width="100%" />
 </p>
 
 <p align="center">
@@ -48,13 +48,12 @@
 
 ---
 
-### 📊 GitHub Stats
+### 📊 GitHub Activity
 
 <p align="left">
-  <img src="https://github-readme-stats.vercel.app/api?username=anirudhjanjirala&show_icons=true&theme=tokyonight&hide_border=true" alt="Anirudh's GitHub stats" height="165" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=anirudhjanjirala&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" height="165" />
+  <img src="https://streak-stats.demolab.com?user=anirudhjanjirala&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
 </p>
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1e293b,100:3b82f6&height=90&section=footer" alt="Footer" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0f172a&height=90&section=footer" alt="Footer" width="100%" />
 </p>
