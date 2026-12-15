@@ -1,0 +1,33 @@
+<svg width="1200" height="240" viewBox="0 0 1200 240" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <pattern id="dots" x="0" y="0" width="18" height="18" patternUnits="userSpaceOnUse">
+      <circle cx="3" cy="3" r="1.4" fill="#DFFF00" fill-opacity="0.14" />
+    </pattern>
+  </defs>
+  <rect width="1200" height="240" rx="20" fill="#080908" />
+  <rect width="1200" height="240" rx="20" fill="url(#dots)" />
+  <rect x="3" y="3" width="1194" height="234" rx="18" stroke="#DFFF00" stroke-width="3" />
+
+  <!-- Top Left Tag -->
+  <rect x="44" y="36" width="376" height="30" rx="6" fill="#DFFF00" />
+  <text x="58" y="56" fill="#080908" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" font-weight="700" letter-spacing="2">
+    AI &amp; FULL-STACK ENGINEER · HYDERABAD
+  </text>
+
+  <!-- Main Display Name -->
+  <text x="44" y="136" fill="#FFF8E8" font-family="system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="64" font-weight="900" letter-spacing="2">
+    ANIRUDH <tspan fill="#DFFF00">JANJIRALA</tspan>
+  </text>
+
+  <!-- Tagline -->
+  <text x="46" y="178" fill="#FFF8E8" fill-opacity="0.82" font-family="system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="20" font-weight="600">
+    LLM Agents · 7-Family AutoML · Next.js + FastAPI · OpenVINO GenAI, Keras &amp; Red Hat AAP Contributor
+  </text>
+
+  <!-- Status Pill Top Right -->
+  <rect x="860" y="36" width="296" height="32" rx="16" fill="#141612" stroke="#DFFF00" stroke-width="1.5" />
+  <circle cx="882" cy="52" r="5" fill="#DFFF00" />
+  <text x="898" y="57" fill="#DFFF00" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" font-weight="700" letter-spacing="1.5">
+    OPEN FOR FREELANCE &amp; ROLES
+  </text>
+</svg>
