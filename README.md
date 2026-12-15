@@ -30,13 +30,13 @@
 
 ---
 
-### Verified Open-Source Contributions
+### Verified Open-Source Contributions (Merged PRs)
 
-| Upstream Repository | Contribution &amp; Impact | Pull Request(s) |
+| Upstream Repository | Merged Contribution | Pull Request |
 | :--- | :--- | :--- |
-| **`openvinotoolkit/openvino.genai`** | Resolved single-token prompt `IndexError` during LLM inference benchmarking (`C++` / `Python`) | [PR #5081](https://github.com/openvinotoolkit/openvino.genai/pull/5081) |
-| **`keras-team/keras`** | Fixed dynamic tensor shape validation in `keras.ops.rearrange` across deep learning graphs | [PR #24409](https://github.com/keras-team/keras/pull/24409) |
-| **`RedHatOfficial/aap-demo`** | 3 merged upstream PRs fixing `catalog_name` error attribution, `x-env` config precedence, and schema default protection | [Merged PRs (#390–#392)](https://github.com/RedHatOfficial/aap-demo/pulls?q=is%3Apr+author%3Aanirudhjanjirala+is%3Amerged) |
+| **`RedHatOfficial/aap-demo`** | `fix(migration): skip empty legacy config values` — preserved schema defaults during config migration | [PR #392 (Merged)](https://github.com/RedHatOfficial/aap-demo/pull/392) |
+| **`RedHatOfficial/aap-demo`** | `fix(config): let canonical x-env override x-env-legacy` — enforced canonical configuration precedence | [PR #391 (Merged)](https://github.com/RedHatOfficial/aap-demo/pull/391) |
+| **`RedHatOfficial/aap-demo`** | `fix(cluster): forward catalog_name in has_signature_failure` — restored `CatalogSource` diagnostic attribution | [PR #390 (Merged)](https://github.com/RedHatOfficial/aap-demo/pull/390) |
 
 ---
 
