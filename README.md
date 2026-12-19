@@ -2,31 +2,24 @@
   <img src="./assets/header-banner.svg" alt="Anirudh Janjirala — AI & Full-Stack Engineer" width="100%" />
 </p>
 
-<table align="center">
-  <tr>
-    <td width="190" align="center" valign="middle">
-      <img src="./assets/anirudh.webp" alt="Anirudh Janjirala" width="165" />
-    </td>
-    <td valign="middle">
-      <h3>"I build intelligent things that come alive."</h3>
-      <p>
-        <strong>AI &amp; Full-Stack Engineer</strong> (B.Tech CSE '25 · Vaagdevi College of Engineering, JNTUH) based in <strong>Hyderabad, India</strong>.<br/>
-        Focused on deterministic LLM agents, leak-free predictive ML pipelines, high-throughput Next.js + FastAPI systems, and upstream open-source engineering.
-      </p>
-      <p>
-        <a href="https://anirudhjanjirala.github.io/">
-          <img src="https://img.shields.io/badge/Portfolio-Live_Site-DFFF00?style=for-the-badge&labelColor=080908" alt="Live Portfolio" />
-        </a>
-        <a href="https://www.linkedin.com/in/janjirala-anirudh/">
-          <img src="https://img.shields.io/badge/LinkedIn-Connect-080908?style=for-the-badge&logo=linkedin&logoColor=DFFF00" alt="LinkedIn" />
-        </a>
-        <a href="mailto:anirudhjanjirala@gmail.com">
-          <img src="https://img.shields.io/badge/Email-anirudhjanjirala%40gmail.com-080908?style=for-the-badge&logo=gmail&logoColor=DFFF00" alt="Email" />
-        </a>
-      </p>
-    </td>
-  </tr>
-</table>
+<div align="center">
+  <h3>"I build intelligent things that come alive."</h3>
+  <p>
+    <strong>AI &amp; Full-Stack Engineer</strong> (B.Tech CSE '25 · Vaagdevi College of Engineering, JNTUH) based in <strong>Hyderabad, India</strong>.<br/>
+    Focused on deterministic LLM agents, leak-free predictive ML pipelines, high-throughput Next.js + FastAPI systems, and upstream open-source engineering.
+  </p>
+  <p>
+    <a href="https://anirudhjanjirala.github.io/">
+      <img src="https://img.shields.io/badge/Portfolio-Live_Site-DFFF00?style=for-the-badge&labelColor=080908" alt="Live Portfolio" />
+    </a>
+    <a href="https://www.linkedin.com/in/janjirala-anirudh/">
+      <img src="https://img.shields.io/badge/LinkedIn-Connect-080908?style=for-the-badge&logo=linkedin&logoColor=DFFF00" alt="LinkedIn" />
+    </a>
+    <a href="mailto:anirudhjanjirala@gmail.com">
+      <img src="https://img.shields.io/badge/Email-anirudhjanjirala%40gmail.com-080908?style=for-the-badge&logo=gmail&logoColor=DFFF00" alt="Email" />
+    </a>
+  </p>
+</div>
 
 ---
 
@@ -34,6 +27,7 @@
 
 | Upstream Repository | Merged Contribution | Pull Request |
 | :--- | :--- | :--- |
+| **`openvinotoolkit/openvino.genai`** | `[llm_bench] Fix IndexError when prompt tokenizes to a single token (#5063)` — extracted `_permute_input_data` with a single-token length guard for BOS tokenizers | [PR #5081 (Merged)](https://github.com/openvinotoolkit/openvino.genai/pull/5081) |
 | **`RedHatOfficial/aap-demo`** | `fix(migration): skip empty legacy config values` — preserved schema defaults during config migration | [PR #392 (Merged)](https://github.com/RedHatOfficial/aap-demo/pull/392) |
 | **`RedHatOfficial/aap-demo`** | `fix(config): let canonical x-env override x-env-legacy` — enforced canonical configuration precedence | [PR #391 (Merged)](https://github.com/RedHatOfficial/aap-demo/pull/391) |
 | **`RedHatOfficial/aap-demo`** | `fix(cluster): forward catalog_name in has_signature_failure` — restored `CatalogSource` diagnostic attribution | [PR #390 (Merged)](https://github.com/RedHatOfficial/aap-demo/pull/390) |
