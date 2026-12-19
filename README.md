@@ -41,7 +41,6 @@
 | **`Agam-Paper-Trading`** | Open-source AI-assisted multi-asset paper trading terminal covering 40,800+ equities, 24/7 crypto, forex, backtester, statutory tax engine, and LLM market sentiment | `Next.js 16` · `React 19` · `FastAPI` · `Polars` · `SQLAlchemy` | [Repo](https://github.com/anirudhjanjirala/Agam-Paper-Trading) · [Demo](https://agam-paper-trading.vercel.app) |
 | **`food-commodity-price-forecasting`** | 1-week &amp; 4-week commodity price forecasting suite benchmarking classical baselines against 7 AutoML model families under strict 26-week walk-forward chronological holdouts | `Python` · `AutoML` · `Statsmodels` · `Scikit-learn` · `pytest` | [Repo](https://github.com/anirudhjanjirala/food-commodity-price-forecasting) |
 | **`food-commodity-market-analysis`** | End-to-end agricultural commodity pipeline with World Bank Open Data, 5-table normalized SQLite warehouse, IQR/Z-score anomaly checks, and USDA/MLA AI verification | `Python` · `SQLite / SQL` · `World Bank API` · `pytest` | [Repo](https://github.com/anirudhjanjirala/food-commodity-market-analysis) |
-| **`anirudhjanjirala.github.io`** | Interactive portfolio featuring WebGL SDF `VenomButton` physics, Framer Motion transitions, and responsive multi-slide HUD | `React 19` · `TypeScript` · `WebGL GLSL` · `Tailwind v4` | [Repo](https://github.com/anirudhjanjirala/anirudhjanjirala.github.io) · [Live](https://anirudhjanjirala.github.io/) |
 
 ---
 
