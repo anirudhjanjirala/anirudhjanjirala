@@ -3,55 +3,60 @@
 </p>
 
 <div align="center">
-  <h3>"I build intelligent things that come alive."</h3>
+  <h3>I build intelligent things that come alive.</h3>
   <p>
-    <strong>AI &amp; Full-Stack Engineer</strong> (B.Tech CSE '25 · Vaagdevi College of Engineering, JNTUH) based in <strong>Hyderabad, India</strong>.<br/>
-    Focused on deterministic LLM agents, leak-free predictive ML pipelines, high-throughput Next.js + FastAPI systems, and upstream open-source engineering.
+    <strong>AI &amp; Full-Stack Engineer</strong> based in Hyderabad, India.<br/>
+    I build voice agents, business software, data pipelines, and interactive web experiences.
   </p>
   <p>
     <a href="https://anirudhjanjirala.github.io/">
-      <img src="https://img.shields.io/badge/Portfolio-Live_Site-DFFF00?style=for-the-badge&labelColor=080908" alt="Live Portfolio" />
+      <img src="https://img.shields.io/badge/Portfolio-Visit-DFFF00?style=for-the-badge&labelColor=080908" alt="Portfolio" />
     </a>
     <a href="https://www.linkedin.com/in/janjirala-anirudh/">
       <img src="https://img.shields.io/badge/LinkedIn-Connect-080908?style=for-the-badge&logo=linkedin&logoColor=DFFF00" alt="LinkedIn" />
     </a>
     <a href="mailto:anirudhjanjirala@gmail.com">
-      <img src="https://img.shields.io/badge/Email-anirudhjanjirala%40gmail.com-080908?style=for-the-badge&logo=gmail&logoColor=DFFF00" alt="Email" />
+      <img src="https://img.shields.io/badge/Email-Contact-080908?style=for-the-badge&logo=gmail&logoColor=DFFF00" alt="Email" />
     </a>
   </p>
 </div>
 
 ---
 
-### Verified Open-Source Contributions (Merged PRs)
+### What I work on
 
-| Upstream Repository | Merged Contribution | Pull Request |
+- **Voice AI:** real-time speech-to-speech agents, multilingual conversations, consent-aware flows, and tool-backed appointment workflows.
+- **Full-stack products:** FastAPI services, React/Next.js interfaces, WebSockets, relational data models, and deployment workflows.
+- **Data & ML:** reproducible pipelines, SQL analysis, time-series forecasting, and chronological model evaluation.
+
+### Projects
+
+| Project | What it does | Stack |
 | :--- | :--- | :--- |
-| **`openvinotoolkit/openvino.genai`** | `[llm_bench] Fix IndexError when prompt tokenizes to a single token (#5063)` — extracted `_permute_input_data` with a single-token length guard for BOS tokenizers | [PR #5081 (Merged)](https://github.com/openvinotoolkit/openvino.genai/pull/5081) |
-| **`RedHatOfficial/aap-demo`** | `fix(migration): skip empty legacy config values` — preserved schema defaults during config migration | [PR #392 (Merged)](https://github.com/RedHatOfficial/aap-demo/pull/392) |
-| **`RedHatOfficial/aap-demo`** | `fix(config): let canonical x-env override x-env-legacy` — enforced canonical configuration precedence | [PR #391 (Merged)](https://github.com/RedHatOfficial/aap-demo/pull/391) |
-| **`RedHatOfficial/aap-demo`** | `fix(cluster): forward catalog_name in has_signature_failure` — restored `CatalogSource` diagnostic attribution | [PR #390 (Merged)](https://github.com/RedHatOfficial/aap-demo/pull/390) |
+| **[SETU](https://github.com/anirudhjanjirala/SETU)** | Multi-tenant AI voice employee and business automation platform with a universal CRM, billing, role-based access, and tenant-isolated data. External telephony, messaging, payment, and storage integrations are currently simulator or configuration boundaries. | Python · FastAPI · PostgreSQL RLS · SQLAlchemy · Alembic · Gemini Live · WebSockets |
+| **[Sravani Voice Agent](https://github.com/anirudhjanjirala/sravani-voice-agent)** | Independent, educational hospital appointment-desk demo with real-time Telugu, Hindi, Tamil, and English voice conversations, consent-based language switching, and booking flows. | Python · FastAPI · Gemini Live · JavaScript · AudioWorklet |
+| **[Agam Paper Trading](https://github.com/anirudhjanjirala/Agam-Paper-Trading)** | Open-source paper-trading terminal for equities, crypto, and forex, with charting, strategy backtesting, portfolio analytics, and a tax engine. [Live demo](https://agam-paper-trading.vercel.app). | Next.js · React · TypeScript · FastAPI · Polars · SQLAlchemy |
+| **[Food Commodity Price Forecasting](https://github.com/anirudhjanjirala/food-commodity-price-forecasting)** | Reproducible 1-week and 4-week forecasts comparing statistical baselines with AutoML models using chronological holdouts and walk-forward evaluation. | Python · Pandas · Scikit-learn · Statsmodels · pytest |
+| **[Food Commodity Market Analysis](https://github.com/anirudhjanjirala/food-commodity-market-analysis)** | Commodity and macro-data pipeline with quality checks, SQL analysis, an Excel dashboard, and source-verified market reporting. | Python · SQLite · SQL · World Bank Open Data · pytest |
+| **[Interactive Portfolio](https://github.com/anirudhjanjirala/anirudhjanjirala.github.io)** | Responsive portfolio with WebGL interactions and motion-driven navigation. [Visit site](https://anirudhjanjirala.github.io/). | React · TypeScript · WebGL · Framer Motion · GitHub Pages |
 
----
+### Open-source contributions
 
-### Featured Projects
+**4 merged pull requests** in upstream projects:
 
-| Repository | Description | Stack | Link |
-| :--- | :--- | :--- | :--- |
-| **`Agam-Paper-Trading`** | Open-source AI-assisted multi-asset paper trading terminal covering 40,800+ equities, 24/7 crypto, forex, backtester, statutory tax engine, and LLM market sentiment | `Next.js 16` · `React 19` · `FastAPI` · `Polars` · `SQLAlchemy` | [Repo](https://github.com/anirudhjanjirala/Agam-Paper-Trading) · [Demo](https://agam-paper-trading.vercel.app) |
-| **`food-commodity-price-forecasting`** | 1-week &amp; 4-week commodity price forecasting suite benchmarking classical baselines against 7 AutoML model families under strict 26-week walk-forward chronological holdouts | `Python` · `AutoML` · `Statsmodels` · `Scikit-learn` · `pytest` | [Repo](https://github.com/anirudhjanjirala/food-commodity-price-forecasting) |
-| **`food-commodity-market-analysis`** | End-to-end agricultural commodity pipeline with World Bank Open Data, 5-table normalized SQLite warehouse, IQR/Z-score anomaly checks, and USDA/MLA AI verification | `Python` · `SQLite / SQL` · `World Bank API` · `pytest` | [Repo](https://github.com/anirudhjanjirala/food-commodity-market-analysis) |
+| Project | Contribution | PR |
+| :--- | :--- | :--- |
+| `openvinotoolkit/openvino.genai` | Fixed a single-token prompt `IndexError` in the LLM benchmark. | [#5081](https://github.com/openvinotoolkit/openvino.genai/pull/5081) |
+| `RedHatOfficial/aap-demo` | Preserved defaults when migrating empty legacy configuration values. | [#392](https://github.com/RedHatOfficial/aap-demo/pull/392) |
+| `RedHatOfficial/aap-demo` | Made canonical `x-env` configuration take precedence over legacy values. | [#391](https://github.com/RedHatOfficial/aap-demo/pull/391) |
+| `RedHatOfficial/aap-demo` | Forwarded `catalog_name` in cluster signature-failure diagnostics. | [#390](https://github.com/RedHatOfficial/aap-demo/pull/390) |
 
----
+### Tools I use
 
-### Technical Stack
-
-- **Generative AI & ML:** OpenAI / Gemini APIs, LangChain, LLM Tool Calling &amp; RAG, OpenVINO GenAI, Keras, Scikit-learn, Statsmodels, AutoML (7 Families)
-- **Full-Stack & APIs:** Next.js 16, React 19, TypeScript, Tailwind CSS v4, FastAPI, Node.js / Express, WebSockets, SQLAlchemy, Three.js / WebGL
-- **Data & Engineering:** Python, C++, Polars, Pandas, NumPy, SQLite / MySQL, MongoDB, pytest, GitHub Actions CI
+`Python` · `TypeScript` · `React` · `Next.js` · `FastAPI` · `PostgreSQL` · `SQLite` · `SQLAlchemy` · `WebSockets` · `Gemini Live` · `Polars` · `Pandas` · `Scikit-learn` · `pytest` · `GitHub Actions`
 
 ---
 
 <p align="center">
-  <sub>Open for freelance AI systems, full-stack web builds, and software engineering roles · <strong>Hyderabad, India</strong></sub>
+  <sub>Open to AI systems, full-stack engineering, and software development opportunities · Hyderabad, India</sub>
 </p>
