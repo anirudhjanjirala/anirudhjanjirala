@@ -1,18 +1,30 @@
 <p align="center">
-  <img src="./assets/header-banner.svg" alt="Anirudh Janjirala — AI & Full-Stack Engineer" width="100%" />
+  <a href="https://anirudhjanjirala.github.io/">
+    <img src="./assets/header-banner.svg" alt="Anirudh Janjirala — AI & Full-Stack Engineer" width="100%" />
+  </a>
 </p>
 
-<table align="center">
+<table align="center" width="100%">
   <tr>
-    <td width="190" align="center" valign="middle">
-      <img src="./assets/anirudh.webp" alt="Anirudh Janjirala" width="165" />
+    <td width="250" align="center" valign="middle">
+      <img src="./assets/anirudh-polaroid.png" alt="Anirudh Janjirala — Hyderabad, India" width="220" />
     </td>
     <td valign="middle">
-      <h3>AI &amp; full-stack engineer.</h3>
+      <h2>Hi, I’m <i>Anirudh.</i></h2>
       <p>
-        I build <strong>voice agents, web apps, and data tools</strong> for businesses — based in <strong>Hyderabad, India</strong>.<br/>
-        B.Tech CSE '25 · Vaagdevi College of Engineering (JNTUH). Focused on multilingual real-time voice AI (Gemini Live), multi-tenant SaaS (FastAPI + PostgreSQL 17 RLS), and reproducible forecasting pipelines.
+        I’m a freelance <strong>AI and full-stack engineer</strong> in Hyderabad. I like working on the details that make software useful, like letting a caller switch languages halfway through booking an appointment.
       </p>
+      <p><sub><strong>4 MERGED OPEN-SOURCE FIXES</strong></sub></p>
+      <p>
+        <a href="https://github.com/openvinotoolkit/openvino.genai/pull/5081">
+          <img src="https://img.shields.io/badge/OpenVINO%20GenAI-01%20MERGED-243fff?style=flat-square&labelColor=121214" alt="OpenVINO GenAI PR #5081 Merged" />
+        </a>
+        &nbsp;
+        <a href="https://github.com/RedHatOfficial/aap-demo/pulls?q=is%3Apr+author%3Aanirudhjanjirala+is%3Amerged">
+          <img src="https://img.shields.io/badge/Red%20Hat%20AAP%20demo-03%20MERGED-243fff?style=flat-square&labelColor=121214" alt="Red Hat AAP demo 3 Merged PRs" />
+        </a>
+      </p>
+      <br />
       <p>
         <a href="https://anirudhjanjirala.github.io/">
           <img src="https://img.shields.io/badge/Portfolio-anirudhjanjirala.github.io-243fff?style=for-the-badge&labelColor=121214" alt="Live Portfolio" />
@@ -30,38 +42,97 @@
 
 ---
 
-### Verified Open-Source Contributions (4 Merged PRs)
+### Selected Work &nbsp; `01 / 03 · 02 / 03 · 03 / 03`
 
-| Upstream Repository | Merged Contribution | Pull Request |
+<table width="100%">
+  <tr>
+    <td width="33%" align="center" valign="top">
+      <a href="https://github.com/anirudhjanjirala/Agam-Paper-Trading">
+        <img src="./assets/agam.png" alt="Agam Trading Platform" width="100%" />
+      </a>
+      <br /><br />
+      <sub><strong>01 / 03 · TRADING</strong></sub><br />
+      <strong>Agam — Trading platform.</strong><br />
+      <sub>Test strategies, simulate trades and track returns after fees across stocks, crypto and forex.</sub><br /><br />
+      <code>Next.js</code> <code>FastAPI</code> <code>Polars</code><br /><br />
+      <a href="https://github.com/anirudhjanjirala/Agam-Paper-Trading"><strong>View code ↗</strong></a>
+    </td>
+    <td width="33%" align="center" valign="top">
+      <a href="https://github.com/anirudhjanjirala/sravani-voice-agent">
+        <img src="./assets/voice.png" alt="Sravani Live Voice AI" width="54%" />
+      </a>
+      <br /><br />
+      <sub><strong>02 / 03 · LIVE VOICE</strong></sub><br />
+      <strong>Sravani — Voice AI.</strong><br />
+      <sub>A hospital appointment demo that lets callers switch between Telugu, Hindi, Tamil and English.</sub><br /><br />
+      <code>Gemini Live</code> <code>WebSockets</code> <code>FastAPI</code><br /><br />
+      <a href="https://github.com/anirudhjanjirala/sravani-voice-agent"><strong>View code ↗</strong></a>
+    </td>
+    <td width="33%" align="center" valign="top">
+      <a href="https://github.com/anirudhjanjirala/SETU">
+        <img src="./assets/setu.png" alt="SETU Business Software" width="100%" />
+      </a>
+      <br /><br />
+      <sub><strong>03 / 03 · CRM</strong></sub><br />
+      <strong>SETU — Business software.</strong><br />
+      <sub>Voice calls, CRM and billing in one workspace, with isolated business records. Dashboard shown with sample data.</sub><br /><br />
+      <code>Python</code> <code>PostgreSQL</code> <code>SQLAlchemy</code><br /><br />
+      <a href="https://github.com/anirudhjanjirala/SETU"><strong>View code ↗</strong></a>
+    </td>
+  </tr>
+</table>
+
+---
+
+### Services &amp; Data Work
+
+<table width="100%">
+  <tr>
+    <td width="54%" valign="middle">
+      <p>
+        <strong>01 · Voice agents</strong><br />
+        <sub>Let customers book by phone in their own language. Call flows, calendar integration and handoff to your team. — <a href="https://github.com/anirudhjanjirala/sravani-voice-agent">See Sravani ↗</a></sub>
+      </p>
+      <p>
+        <strong>02 · Web apps</strong><br />
+        <sub>Replace scattered spreadsheets with a shared workspace. Dashboards, APIs and access controls for each role. — <a href="https://github.com/anirudhjanjirala/SETU">See SETU ↗</a></sub>
+      </p>
+      <p>
+        <strong>03 · Forecasting</strong><br />
+        <sub>Turn historical prices into weekly forecasts. Clean data, compare models and evaluate on unseen weeks. — <a href="https://github.com/anirudhjanjirala/food-commodity-price-forecasting">See Commodity forecasts ↗</a></sub>
+      </p>
+      <p>
+        <strong>+ Market SQL analytics</strong><br />
+        <sub>5-table SQLite pipeline with World Bank Open Data, FX normalization and USDA/MLA verification. — <a href="https://github.com/anirudhjanjirala/food-commodity-market-analysis">See Market analysis ↗</a></sub>
+      </p>
+    </td>
+    <td width="46%" align="center" valign="middle">
+      <a href="https://github.com/anirudhjanjirala/food-commodity-price-forecasting">
+        <img src="./assets/wheat-chart.svg" alt="Weekly wheat prices from June to December 2026, actual and one-week forecast" width="100%" />
+      </a>
+      <br />
+      <sub>Actual vs. 1-week walk-forward wheat forecast (Jun–Dec 2026)</sub>
+    </td>
+  </tr>
+</table>
+
+---
+
+### Verified Open-Source Fixes (Merged PRs)
+
+| Upstream Repository | Merged Fix | Pull Request |
 | :--- | :--- | :--- |
-| **`openvinotoolkit/openvino.genai`** | `[llm_bench]` Fixed `IndexError` when a prompt tokenizes to a single token (`#5063`) | [PR #5081 (Merged)](https://github.com/openvinotoolkit/openvino.genai/pull/5081) |
-| **`RedHatOfficial/aap-demo`** | `fix(migration): skip empty legacy config values` — preserved schema defaults during config migration | [PR #392 (Merged)](https://github.com/RedHatOfficial/aap-demo/pull/392) |
-| **`RedHatOfficial/aap-demo`** | `fix(config): let canonical x-env override x-env-legacy` — enforced canonical configuration precedence | [PR #391 (Merged)](https://github.com/RedHatOfficial/aap-demo/pull/391) |
-| **`RedHatOfficial/aap-demo`** | `fix(cluster): forward catalog_name in has_signature_failure` — restored `CatalogSource` diagnostic attribution | [PR #390 (Merged)](https://github.com/RedHatOfficial/aap-demo/pull/390) |
-
----
-
-### Featured Projects
-
-| Repository | Description | Stack | Link |
-| :--- | :--- | :--- | :--- |
-| **`SETU`** | Universal AI Business Automation &amp; Voice Employee SaaS — multi-tenant CRM, billing, and realtime voice runtime with forced Row-Level Security | `FastAPI` · `PostgreSQL 17 RLS` · `SQLAlchemy 2.0` · `Alembic 0022` · `Gemini Live` | [Repo](https://github.com/anirudhjanjirala/SETU) |
-| **`sravani-voice-agent`** | Real-time multilingual hospital appointment voice agent letting callers switch across Telugu, Hindi, Tamil, and English mid-call | `Gemini Live` · `AudioWorklet` · `WebSockets` · `FastAPI` | [Repo](https://github.com/anirudhjanjirala/sravani-voice-agent) |
-| **`Agam-Paper-Trading`** | Open-source local-PC multi-asset paper trading terminal (40,800+ equities, 24/7 crypto, forex), backtester, and statutory tax engine | `Next.js 16` · `React 19` · `FastAPI` · `Polars` · `SQLAlchemy` | [Repo](https://github.com/anirudhjanjirala/Agam-Paper-Trading) |
-| **`food-commodity-price-forecasting`** | Weekly food commodity forecasting suite benchmarking classical baselines vs 7 AutoML families under 26-week walk-forward chronological holdouts | `Python` · `AutoML` · `Statsmodels` · `Scikit-learn` · `pytest` | [Repo](https://github.com/anirudhjanjirala/food-commodity-price-forecasting) |
-| **`food-commodity-market-analysis`** | End-to-end agricultural commodity research pipeline with World Bank Open Data, 5-table SQLite warehouse, and USDA/MLA AI verification | `Python` · `SQLite / SQL` · `World Bank API` · `pytest` | [Repo](https://github.com/anirudhjanjirala/food-commodity-market-analysis) |
-| **`anirudhjanjirala.github.io`** | Personal portfolio featuring GPU-composited GSAP ScrollTrigger camera choreography, interactive service demos, and responsive layouts | `React 19` · `TypeScript` · `GSAP` · `Vite` | [Repo](https://github.com/anirudhjanjirala/anirudhjanjirala.github.io) · [Live](https://anirudhjanjirala.github.io/) |
-
----
-
-### Core Stack
-
-- **Voice &amp; Generative AI:** Gemini Live (`BidiGenerateContent`), AudioWorklet PCM16 streaming, function-calling agents, OpenVINO GenAI, RAG &amp; evaluation loops
-- **Full-Stack &amp; APIs:** FastAPI, Next.js 16, React 19, TypeScript, WebSockets, SQLAlchemy 2.0, Alembic, GSAP
-- **Data &amp; Engineering:** Python, PostgreSQL 17 (Forced RLS), Polars, Pandas, SQLite / MySQL, Scikit-learn, Statsmodels, pytest, GitHub Actions
+| **`openvinotoolkit/openvino.genai`** | `[llm_bench]` Fix `IndexError` when prompt tokenizes to a single token (`#5063`) | [PR #5081 (Merged)](https://github.com/openvinotoolkit/openvino.genai/pull/5081) |
+| **`RedHatOfficial/aap-demo`** | `fix(migration): skip empty legacy config values` | [PR #392 (Merged)](https://github.com/RedHatOfficial/aap-demo/pull/392) |
+| **`RedHatOfficial/aap-demo`** | `fix(config): let canonical x-env override x-env-legacy` | [PR #391 (Merged)](https://github.com/RedHatOfficial/aap-demo/pull/391) |
+| **`RedHatOfficial/aap-demo`** | `fix(cluster): forward catalog_name in has_signature_failure` | [PR #390 (Merged)](https://github.com/RedHatOfficial/aap-demo/pull/390) |
 
 ---
 
 <p align="center">
-  <sub>Available for freelance voice agents, web apps, and data tools · <strong>Hyderabad, India</strong></sub>
+  <strong>LET’S TALK</strong> · <sub>Available for freelance projects</sub><br /><br />
+  <a href="mailto:anirudhjanjirala@gmail.com"><strong>anirudhjanjirala@gmail.com</strong></a> &nbsp;·&nbsp;
+  <a href="https://anirudhjanjirala.github.io/"><strong>Portfolio ↗</strong></a> &nbsp;·&nbsp;
+  <a href="https://github.com/anirudhjanjirala"><strong>GitHub ↗</strong></a> &nbsp;·&nbsp;
+  <a href="https://www.linkedin.com/in/janjirala-anirudh/"><strong>LinkedIn ↗</strong></a>
 </p>
